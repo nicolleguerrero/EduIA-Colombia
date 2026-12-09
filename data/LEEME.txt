@@ -1,1 +1,26 @@
+EduIA Colombia
+
+Esta carpeta contiene documentos públicos y confiables sobre educación en Colombia.
+
+Documentos utilizados:
+- Guía de orientación del Examen Saber 11.º 2025-2, publicada por el Icfes.
+- Guía de orientación del Examen Saber TyT 2025-2, publicada por el Icfes.
+- Documento metodológico de crédito educativo 2025-2, publicado por el ICETEX.
+- Documento público adicional relacionado con educación en Colombia.
+
+Propósito:
+Estos documentos se utilizan con fines académicos para probar un sistema
+de recuperación documental que muestra fragmentos, fuentes y páginas.
+
+Fuentes oficiales:
+https://www.icfes.gov.co/
+https://www.icetex.gov.co/
+https://www.mineducacion.gov.co/
+
+Uso:
+Proyecto académico sin fines comerciales. Verifica siempre la información
+en las entidades oficiales.
+
+Advertencia:
+No contiene datos personales, privados ni confidenciales.
 
